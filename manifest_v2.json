@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "com.yg.huarong",
+    "restype": "quick_app",
+    "name": "华容道",
+    "description": "曹操走过华容道~杨志也曾卖宝刀~",
+    "preview": [
+      "media/4590.png",
+      "media/4591.png",
+      "media/4589.png"
+    ],
+    "icon": "media/4593.png",
+    "cover": "media/4588.png",
+    "author": [
+      {
+        "name": "sinmy",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/华容道.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
