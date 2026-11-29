@@ -3,14 +3,14 @@
     "id": "com.yg.huarong",
     "restype": "quick_app",
     "name": "华容道",
-    "description": "曹操走过华容道~杨志也曾卖宝刀~",
+    "description": "把曹操从棋盘底部放出去。点一下棋子选中（变黄），再点相邻的空格，棋子就滑过去。曹操是 2×2 的大块，四周被五虎将和四个兵挤住，得一点点挪开才能让他脱身。经典「横刀立马」布局，4 列 × 5 行，最少 81 步。两种点法：选中棋子后点空格移动；或者连点同一个棋子，只有一条路能走时直接滑过去。",
     "preview": [
-      "media/4590.png",
-      "media/4591.png",
-      "media/4589.png"
+      "media/4620.png",
+      "media/4625.png",
+      "media/4626.png"
     ],
-    "icon": "media/4593.png",
-    "cover": "media/4588.png",
+    "icon": "media/4619.png",
+    "cover": "media/4641.jpg",
     "author": [
       {
         "name": "sinmy",
@@ -21,9 +21,9 @@
   "links": [],
   "downloads": {
     "xmws3": {
-      "version": "1.0.0",
-      "file_name": "downloads/华容道.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.1.1",
+      "file_name": "downloads/华容道.release.1.1.1.rpk",
+      "versionCode": 9
     }
   },
   "ext": {
