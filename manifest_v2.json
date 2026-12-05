@@ -24,6 +24,11 @@
       "version": "1.1.1",
       "file_name": "downloads/华容道.release.1.1.1.rpk",
       "versionCode": 9
+    },
+    "xmrw6": {
+      "version": "1.1.1",
+      "file_name": "downloads/com.yg.huarong-rw6-432x514.rpk",
+      "versionCode": 4
     }
   },
   "ext": {}
